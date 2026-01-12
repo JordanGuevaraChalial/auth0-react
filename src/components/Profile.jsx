@@ -6,15 +6,17 @@ const Profile = () => {
     return null;
   }
   return <div className="perfil">
-    {user.picture && 
-        <img src={user.picture} 
+    {user.picture && (
+      <img src={user.picture} 
         alt={user.name} 
         className="foto"
-        />}
-        <div className="info">
+        />     
+    )}
+    <div className="info">
             <h2 className="nombre">{user.name}</h2>
             <p className="email">{user.email}</p>
         </div>
     </div>;
+        
 }
 export default Profile;
